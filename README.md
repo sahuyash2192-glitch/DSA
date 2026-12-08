@@ -51,6 +51,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/sahuyash2192-glitch/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/sahuyash2192-glitch/DSA/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/sahuyash2192-glitch/DSA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sahuyash2192-glitch/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0242-valid-anagram](https://github.com/sahuyash2192-glitch/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/sahuyash2192-glitch/DSA/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/sahuyash2192-glitch/DSA/tree/master/0387-first-unique-character-in-a-string) |
@@ -93,6 +94,7 @@
 | [0075-sort-colors](https://github.com/sahuyash2192-glitch/DSA/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/sahuyash2192-glitch/DSA/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/sahuyash2192-glitch/DSA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sahuyash2192-glitch/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sahuyash2192-glitch/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/sahuyash2192-glitch/DSA/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/sahuyash2192-glitch/DSA/tree/master/0287-find-the-duplicate-number) |
@@ -235,6 +237,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/sahuyash2192-glitch/DSA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sahuyash2192-glitch/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0287-find-the-duplicate-number](https://github.com/sahuyash2192-glitch/DSA/tree/master/0287-find-the-duplicate-number) |
 ## Dynamic Programming
 |  |
@@ -296,6 +299,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sahuyash2192-glitch/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/sahuyash2192-glitch/DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/sahuyash2192-glitch/DSA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sahuyash2192-glitch/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/sahuyash2192-glitch/DSA/tree/master/0206-reverse-linked-list) |
 | [0707-design-linked-list](https://github.com/sahuyash2192-glitch/DSA/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/sahuyash2192-glitch/DSA/tree/master/0876-middle-of-the-linked-list) |
