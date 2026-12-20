@@ -1,14 +1,16 @@
 class Solution {
     public int addDigits(int num) {
-   return fun(num,0);
-    }  
-    int fun(int num,int ans){
-           if(num==0){if(ans<10)return ans;
-           return fun(ans,0);
-           }
-   
-        ans+=num%10;
-     
-      return fun(num/10,ans); 
-    } 
+        int sum=0;
+        if(num<10)return num;
+        while(true){
+            sum=0;
+            while(num!=0){
+                sum+=num%10;
+                num/=10;
+            }
+           if(sum>=10)num=sum;
+           else break;
+        }
+        return sum;
+    }
 }
